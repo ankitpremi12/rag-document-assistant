@@ -107,7 +107,3 @@ A highly optimized 1.1 billion parameter model. It provides excellent speed for 
 Using `IndexFlatIP` for exact inner-product search (equivalent to cosine similarity on normalized vectors), providing instantaneous retrieval for small to medium document sets.
 
 ---
-
-## Demo
-
-*(Add screenshots or a GIF of the working application here)*
