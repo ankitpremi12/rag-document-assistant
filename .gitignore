@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+vectordb/
+chunks/
+*.faiss
+*.pt
+*.bin
+.DS_Store
